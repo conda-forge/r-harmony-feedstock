@@ -10,12 +10,8 @@ source:
     - {{ cran_mirror }}/src/contrib/harmony_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/harmony/harmony_{{ version }}.tar.gz
   sha256: e808b5204fc4afafb934f695ed6e9f797d6f062e1e1242521bdb7deb48dc83f7
-  patches:
-    - patches/0001-debug-win-config.patch
 
 build:
-  # debug
-  skip: true  # [not win]
   number: 0
   rpaths:
     - lib/R/lib/
