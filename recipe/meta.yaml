@@ -48,28 +48,25 @@ requirements:
     - {{ posix }}zip               # [win]
   host:
     - r-base
+    - r-cowplot
+    - r-dplyr
+    - r-ggplot2
     - r-matrix
     - r-rcpp
     - r-rcpparmadillo
     - r-rcppprogress
     - r-rhpcblasctl
-    - r-cowplot
-    - r-dplyr
-    - r-ggplot2
     - r-rlang
     - r-tibble
     - libblas
     - liblapack
   run:
     - r-base
-    - r-matrix
-    - r-rcpp
-    - r-rcpparmadillo
-    - r-rcppprogress
-    - r-rhpcblasctl
     - r-cowplot
     - r-dplyr
     - r-ggplot2
+    - r-matrix
+    - r-rhpcblasctl
     - r-rlang
     - r-tibble
 
