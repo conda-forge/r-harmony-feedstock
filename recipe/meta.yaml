@@ -1,4 +1,4 @@
-{% set version = "2.0.2" %}
+{% set version = "2.0.5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/harmony_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/harmony/harmony_{{ version }}.tar.gz
-  sha256: a7e625493938f66e983f95df442241ee672bf5e6b2e9cfe422b82a14de6380d2
+  sha256: 907a3c4808656f6bad5a8e314704f92a0cb159ae298390315d5c73794d9a0c6c
 
 build:
   number: 0
