@@ -1,4 +1,4 @@
-{% set version = "2.0.2" %}
+{% set version = "2.0.4" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/harmony_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/harmony/harmony_{{ version }}.tar.gz
-  sha256: a7e625493938f66e983f95df442241ee672bf5e6b2e9cfe422b82a14de6380d2
+  sha256: e808b5204fc4afafb934f695ed6e9f797d6f062e1e1242521bdb7deb48dc83f7
 
 build:
   number: 0
@@ -40,7 +40,8 @@ requirements:
     - {{ stdlib('m2w64_c') }}      # [win]
     - {{ compiler('cxx') }}        # [not win]
     - {{ compiler('m2w64_cxx') }}  # [win]
-    - {{ compiler('fortran') }}    # [osx and arm64]
+    - {{ compiler('fortran') }}        # [osx and arm64]
+    - {{ compiler('m2w64_fortran') }}  # [win]
     - {{ posix }}filesystem        # [win]
     - {{ posix }}make
     - {{ posix }}sed               # [win]
@@ -48,28 +49,26 @@ requirements:
     - {{ posix }}zip               # [win]
   host:
     - r-base
+    - r-cowplot
+    - r-dplyr
+    - r-ggplot2
     - r-matrix
     - r-rcpp
     - r-rcpparmadillo
     - r-rcppprogress
     - r-rhpcblasctl
-    - r-cowplot
-    - r-dplyr
-    - r-ggplot2
     - r-rlang
     - r-tibble
     - libblas
     - liblapack
   run:
     - r-base
-    - r-matrix
-    - r-rcpp
-    - r-rcpparmadillo
-    - r-rcppprogress
-    - r-rhpcblasctl
     - r-cowplot
     - r-dplyr
     - r-ggplot2
+    - r-matrix
+    - r-rcpp
+    - r-rhpcblasctl
     - r-rlang
     - r-tibble
 
