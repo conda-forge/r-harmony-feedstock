@@ -3,7 +3,7 @@
 
 package:
   name: r-harmony
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 907a3c4808656f6bad5a8e314704f92a0cb159ae298390315d5c73794d9a0c6c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
